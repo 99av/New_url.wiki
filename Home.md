@@ -1,10 +1,10 @@
-*### 2018年11月10日久久AV最新地址：
+*### 2018年11月20日99AV最新地址：
 
-https://99mm5.com
+http://99mmi.com
 
-https://99a10.com
+http://99kjs.com
 
-https://99a13.com
+http://99csa.com
 
 请收藏这个页面。如果发现打不开或者被跳转的情况，请及时联系99av.net@gmail.com
 
